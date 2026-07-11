@@ -1,0 +1,116 @@
+﻿<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wildflower Honey — Brochure</title>
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body class="min-h-screen flex flex-col mesh-bg">
+  <header class="sticky top-0 z-50 glass border-b border-white/10">
+    <nav class="relative mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8" aria-label="Main navigation">
+      <a href="../index.html" class="font-heading text-2xl font-semibold tracking-wide text-foreground transition-colors duration-300 hover:text-gold cursor-pointer">Brochure</a>
+      <button id="nav-toggle" type="button" class="inline-flex cursor-pointer items-center justify-center rounded-lg p-2 text-foreground/80 transition-colors duration-300 hover:bg-white/5 focus:outline-none focus-visible:ring-2 focus-visible:ring-accent md:hidden" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle menu">
+        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <div id="nav-menu" class="hidden w-full flex-col gap-1 border-t border-white/10 pt-4 md:flex md:w-auto md:flex-row md:items-center md:gap-2 md:border-0 md:pt-0 absolute md:static top-full left-0 right-0 glass md:bg-transparent px-4 md:px-0 pb-4 md:pb-0">
+        <a href="../index.html" class="block rounded-lg px-3 py-2 text-sm font-medium text-foreground/70 transition-colors duration-300 hover:bg-white/5 hover:text-foreground cursor-pointer">Home</a>
+        <a href="../about.html" class="block rounded-lg px-3 py-2 text-sm font-medium text-foreground/70 transition-colors duration-300 hover:bg-white/5 hover:text-foreground cursor-pointer">About</a>
+        <a href="../catalog.html" class="block rounded-lg px-3 py-2 text-sm font-medium text-foreground/70 transition-colors duration-300 hover:bg-white/5 hover:text-foreground cursor-pointer">Catalog</a>
+        <a href="../products.html" class="block rounded-lg px-3 py-2 text-sm font-medium text-accent cursor-pointer">Products</a>
+        <a href="../cart.html" class="relative md:ml-2 inline-flex cursor-pointer items-center gap-2 rounded-lg glass px-4 py-2 text-sm font-semibold text-foreground/80 transition-colors duration-300 hover:bg-white/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-accent" aria-label="View cart">
+          <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+          <span class="hidden sm:inline">Cart</span>
+          <span id="cart-count" class="absolute -right-1.5 -top-1.5 flex h-5 min-w-[1.25rem] items-center justify-center rounded-full bg-accent px-1 text-[10px] font-bold text-white hidden" aria-live="polite">0</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="flex-1">
+    <div class="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
+      <nav aria-label="Breadcrumb" class="mb-8 text-sm text-foreground/50">
+        <ol class="flex flex-wrap items-center gap-2">
+          <li><a href="../index.html" class="cursor-pointer transition-colors duration-300 hover:text-gold">Home</a></li>
+          <li aria-hidden="true" class="text-foreground/30">/</li>
+          <li><a href="../products.html" class="cursor-pointer transition-colors duration-300 hover:text-gold">Products</a></li>
+          <li aria-hidden="true" class="text-foreground/30">/</li>
+          <li class="font-medium text-foreground">Wildflower Honey</li>
+        </ol>
+      </nav>
+
+      <div class="grid gap-10 lg:grid-cols-2 lg:gap-16">
+        <div>
+          <div id="gallery-main" class="glass-card aspect-square overflow-hidden rounded-2xl bg-gradient-to-br from-white/8 via-accent/12 to-secondary/30 flex items-center justify-center">
+            <svg class="h-24 w-24 text-accent/30" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21 11.25v8.25a1.5 1.5 0 01-1.5 1.5H5.25a1.5 1.5 0 01-1.5-1.5v-8.25M12 4.875A2.625 2.625 0 109.375 7.5H12m0-2.625V7.5m0-2.625A2.625 2.625 0 1114.625 7.5H12m0 0V21m-8.625-9.75h18c.621 0 1.125-.504 1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125h-18c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125z"/></svg>
+          </div>
+          <div class="mt-4 flex gap-3" role="group" aria-label="Product image thumbnails">
+            <button type="button" class="gallery-thumb aspect-square w-20 cursor-pointer overflow-hidden rounded-xl border-2 border-accent bg-gradient-to-br from-white/8 via-accent/12 to-secondary/30 transition-colors duration-300 hover:border-accent/70 focus:outline-none focus-visible:ring-2 focus-visible:ring-accent" data-gradient="from-white/8 via-accent/12 to-secondary/30" aria-label="Main product view" aria-pressed="true">
+              <span class="sr-only">Main view</span>
+            </button>
+            <button type="button" class="gallery-thumb aspect-square w-20 cursor-pointer overflow-hidden rounded-xl border-2 border-white/10 bg-gradient-to-br from-accent/25 via-secondary/20 to-white/5 transition-colors duration-300 hover:border-accent/70 focus:outline-none focus-visible:ring-2 focus-visible:ring-accent" data-gradient="from-accent/25 via-secondary/20 to-white/5" aria-label="Alternate product view" aria-pressed="false">
+              <span class="sr-only">Alternate view</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="glass-strong rounded-2xl p-8 sm:p-10">
+          <span class="text-xs font-semibold uppercase tracking-[0.2em] text-accent">Honey</span>
+          <h1 class="mt-3 font-heading text-3xl font-semibold text-foreground sm:text-4xl">Wildflower Honey</h1>
+          <p class="mt-5 font-heading text-3xl font-semibold text-gold">&euro;18.99</p>
+          <p class="mt-5 text-lg text-foreground/80">Light, floral honey from diverse wildflower meadows.</p>
+          <p class="mt-4 text-foreground/60 leading-relaxed">A delicate honey with subtle floral notes from spring wildflowers. Lighter in colour and milder in taste than our thyme honey — wonderful in tea, on toast, or as a natural sweetener in baking.</p>
+          <button type="button" data-add-to-cart data-id="7" data-slug="wildflower-honey" data-name="Wildflower Honey" data-price="18.99" data-in-stock="true" class="mt-8 inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-lg btn-gold px-8 py-3.5 text-sm font-semibold tracking-wide focus:outline-none focus-visible:ring-2 focus-visible:ring-accent sm:w-auto">
+            <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+            Add to Cart
+          </button>
+        </div>
+      </div>
+
+      <section class="mt-20" aria-labelledby="related-heading">
+        <h2 id="related-heading" class="font-heading text-2xl font-semibold text-foreground">You May Also Like</h2>
+        <div class="mt-8 grid gap-6 sm:grid-cols-2">
+          <article class="glass-card group overflow-hidden rounded-2xl">
+            <a href="honey-thyme.html" class="block cursor-pointer">
+              <div class="aspect-square bg-gradient-to-br from-accent/25 via-secondary/20 to-white/5 flex items-center justify-center"><svg class="h-16 w-16 text-accent/30" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21 11.25v8.25a1.5 1.5 0 01-1.5 1.5H5.25a1.5 1.5 0 01-1.5-1.5v-8.25M12 4.875A2.625 2.625 0 109.375 7.5H12m0-2.625V7.5m0-2.625A2.625 2.625 0 1114.625 7.5H12m0 0V21m-8.625-9.75h18c.621 0 1.125-.504 1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125h-18c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125z"/></svg></div>
+              <div class="p-5"><span class="text-xs font-semibold uppercase tracking-[0.15em] text-accent">Honey</span><h3 class="mt-1 font-heading text-lg font-semibold text-foreground group-hover:text-gold transition-colors duration-300">Thyme Honey</h3><p class="mt-3 font-semibold text-gold">&euro;14.99</p></div>
+            </a>
+          </article>
+          <article class="glass-card group overflow-hidden rounded-2xl">
+            <a href="gift-basket-premium.html" class="block cursor-pointer">
+              <div class="aspect-square bg-gradient-to-br from-white/10 via-accent/15 to-primary/40 flex items-center justify-center"><svg class="h-16 w-16 text-accent/30" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M21 11.25v8.25a1.5 1.5 0 01-1.5 1.5H5.25a1.5 1.5 0 01-1.5-1.5v-8.25M12 4.875A2.625 2.625 0 109.375 7.5H12m0-2.625V7.5m0-2.625A2.625 2.625 0 1114.625 7.5H12m0 0V21m-8.625-9.75h18c.621 0 1.125-.504 1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125h-18c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125z"/></svg></div>
+              <div class="p-5"><span class="text-xs font-semibold uppercase tracking-[0.15em] text-accent">Gifts</span><h3 class="mt-1 font-heading text-lg font-semibold text-foreground group-hover:text-gold transition-colors duration-300">Premium Gift Basket</h3><p class="mt-3 font-semibold text-gold">&euro;89.99</p></div>
+            </a>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="border-t border-white/10 glass">
+    <div class="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8 text-center text-xs text-foreground/40">
+      <p>&copy; 2026 Brochure. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/nav.js"></script>
+  <script src="../assets/js/cart.js"></script>
+  <script>
+    document.querySelectorAll('.gallery-thumb').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var main = document.getElementById('gallery-main');
+        var gradient = btn.getAttribute('data-gradient');
+        main.className = main.className.replace(/from-[\w/-]+ (via-[\w/-]+ )?to-[\w/-]+/, gradient);
+        document.querySelectorAll('.gallery-thumb').forEach(function (t) {
+          t.setAttribute('aria-pressed', 'false');
+          t.classList.remove('border-accent');
+          t.classList.add('border-white/10');
+        });
+        btn.setAttribute('aria-pressed', 'true');
+        btn.classList.remove('border-white/10');
+        btn.classList.add('border-accent');
+      });
+    });
+  </script>
+</body>
+</html>

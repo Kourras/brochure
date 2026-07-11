@@ -1,0 +1,98 @@
+﻿[
+  {
+    "id": "1",
+    "slug": "olive-oil-classic",
+    "name": "Classic Olive Oil",
+    "price": 24.99,
+    "category": "oils",
+    "tags": ["organic", "bestseller"],
+    "image": "assets/images/products/olive-oil-classic.jpg",
+    "shortDescription": "Cold-pressed extra virgin olive oil from Cyprus groves.",
+    "description": "Our Classic Olive Oil is harvested from family-owned groves in the Troodos foothills. Cold-pressed within hours of picking to preserve its fruity aroma and peppery finish. Perfect for salads, dipping, and light cooking.",
+    "inStock": true
+  },
+  {
+    "id": "2",
+    "slug": "honey-thyme",
+    "name": "Thyme Honey",
+    "price": 14.99,
+    "category": "honey",
+    "tags": ["organic", "local"],
+    "image": "assets/images/products/honey-thyme.jpg",
+    "shortDescription": "Wild thyme honey with a rich, herbal sweetness.",
+    "description": "Collected from bees foraging on wild thyme across the Mediterranean hillsides. This honey has a distinctive amber colour and complex herbal notes. Unfiltered and unpasteurised for maximum flavour.",
+    "inStock": true
+  },
+  {
+    "id": "3",
+    "slug": "herb-seasoning",
+    "name": "Mediterranean Herb Blend",
+    "price": 9.99,
+    "category": "spices",
+    "tags": ["handmade"],
+    "image": "assets/images/products/herb-seasoning.jpg",
+    "shortDescription": "A balanced blend of oregano, thyme, and rosemary.",
+    "description": "Hand-blended in small batches using sun-dried herbs from local farms. Ideal for grilled meats, roasted vegetables, and traditional Cypriot dishes. No additives or preservatives.",
+    "inStock": true
+  },
+  {
+    "id": "4",
+    "slug": "gift-basket-premium",
+    "name": "Premium Gift Basket",
+    "price": 89.99,
+    "category": "gifts",
+    "tags": ["bestseller", "gift"],
+    "image": "assets/images/products/gift-basket-premium.jpg",
+    "shortDescription": "Curated selection of our finest products in a woven basket.",
+    "description": "The ultimate Brochure gift experience. Includes reserve olive oil, thyme honey, herb blend, sea salt flakes, and artisan crackers — beautifully presented in a hand-woven basket with a personalised note card.",
+    "inStock": true
+  },
+  {
+    "id": "5",
+    "slug": "olive-oil-reserve",
+    "name": "Reserve Olive Oil",
+    "price": 49.99,
+    "category": "oils",
+    "tags": ["premium", "limited"],
+    "image": "assets/images/products/olive-oil-reserve.jpg",
+    "shortDescription": "Limited-edition first-harvest extra virgin olive oil.",
+    "description": "Pressed from the first harvest of the season, this reserve oil offers an exceptionally low acidity and vibrant green character. Bottled in dark glass to protect its delicate qualities. Only 500 bottles produced annually.",
+    "inStock": true
+  },
+  {
+    "id": "6",
+    "slug": "sea-salt-flakes",
+    "name": "Sea Salt Flakes",
+    "price": 7.99,
+    "category": "spices",
+    "tags": ["local"],
+    "image": "assets/images/products/sea-salt-flakes.jpg",
+    "shortDescription": "Hand-harvested flaky sea salt from the Mediterranean coast.",
+    "description": "Delicate pyramid-shaped crystals with a clean, briny taste. Harvested using traditional methods along the Cyprus coastline. A finishing salt that elevates any dish with a satisfying crunch.",
+    "inStock": true
+  },
+  {
+    "id": "7",
+    "slug": "wildflower-honey",
+    "name": "Wildflower Honey",
+    "price": 18.99,
+    "category": "honey",
+    "tags": ["organic"],
+    "image": "assets/images/products/wildflower-honey.jpg",
+    "shortDescription": "Light, floral honey from diverse wildflower meadows.",
+    "description": "A delicate honey with subtle floral notes from spring wildflowers. Lighter in colour and milder in taste than our thyme honey — wonderful in tea, on toast, or as a natural sweetener in baking.",
+    "inStock": true
+  },
+  {
+    "id": "8",
+    "slug": "spice-gift-set",
+    "name": "Spice Gift Set",
+    "price": 34.99,
+    "category": "gifts",
+    "tags": ["gift", "handmade"],
+    "image": "assets/images/products/spice-gift-set.jpg",
+    "shortDescription": "Three artisan spice blends in reusable glass jars.",
+    "description": "A thoughtful gift for home cooks. Includes Mediterranean Herb Blend, Smoked Paprika, and Za'atar Seasoning in labelled glass jars with a wooden serving spoon. Packaged in a recyclable gift box.",
+    "inStock": false
+  }
+]
